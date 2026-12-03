@@ -64,6 +64,7 @@ Repräsentiert eine einzelne Übungseinheit.
 - Übungseinheiten können erstellt, bearbeitet und gelöscht werden.
 - Statistiken werden aus den vorhandenen Übungseinheiten berechnet.
 - Berechnete Statistiken werden nicht separat gespeichert.
+- Eine Kalenderwoche beginnt am Montag und endet am Sonntag.
 
 ## 5. Datenpersistenz
 
@@ -86,7 +87,17 @@ Für das MVP sind folgende Ansichten vorgesehen:
 
 Die Visualisierung der Übungszeiten erfolgt mit Swift Charts.
 
-Die konkrete Navigation und Gestaltung werden während der Entwicklung festgelegt.
+Die Hauptnavigation erfolgt über eine native SwiftUI `TabView`
+mit zwei Bereichen:
+
+- Dashboard
+- Übungsverlauf
+
+Die Ansichten zur Erstellung und Bearbeitung von Übungseinheiten
+sind über die Hauptansichten erreichbar.
+
+Die konkrete visuelle Gestaltung wird während der Entwicklung
+festgelegt.
 
 ## 7. Testkonzept
 
@@ -100,6 +111,13 @@ Der Fokus liegt insbesondere auf:
 - Korrekter Zuordnung von Übungseinheiten zu Kalenderwochen.
 
 Die Benutzeroberfläche wird zusätzlich im iOS-Simulator oder auf einem physischen Gerät überprüft.
+
+Für das MVP werden End-to-End-Tests manuell im iOS-Simulator
+oder auf einem physischen Gerät durchgeführt.
+
+Auf automatisierte UI- und End-to-End-Tests wird zunächst
+verzichtet. Fachliche Logik wird weiterhin gemäß dem
+TDD-Prinzip automatisiert getestet.
 
 ## 8. Architekturentscheidungen
 
